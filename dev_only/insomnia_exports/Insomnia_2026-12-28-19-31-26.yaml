@@ -1,0 +1,53 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: TICKETS
+meta:
+  id: wrk_c6b995c2c47e4b77bbcc4e1d4f517962
+  created: 1798466064800
+  modified: 1798466064800
+  description: ""
+collection:
+  - url: http://127.0.0.1:3000/api/tickets
+    name: TicketRegister
+    meta:
+      id: req_3a73f8b90e6c4ae29cf7cbd43d87b252
+      created: 1798466075370
+      modified: 1798466365851
+      isPrivate: false
+      description: ""
+      sortKey: -1798466075370
+    method: POST
+    body:
+      mimeType: application/json
+      text: >-
+        {
+            "title": "anurag",
+            "description": "12345678910111213141516171819202122224256272829303132333435363738394041424345464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899100",
+            "category": "accounts",
+            "priority": "high",
+        	"department" : "technical"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_229eee02d1c22e766b1fbf8167cd542020c4ded1
+    created: 1798466064815
+    modified: 1798466064815
+environments:
+  name: Base Environment
+  meta:
+    id: env_229eee02d1c22e766b1fbf8167cd542020c4ded1
+    created: 1798466064809
+    modified: 1798466064809
+    isPrivate: false
